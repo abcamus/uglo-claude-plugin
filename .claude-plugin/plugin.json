@@ -1,0 +1,19 @@
+{
+  "name": "uglo",
+  "displayName": "Uglo",
+  "version": "1.0.0",
+  "description": "Connect Claude to 20 cloud storage services through Uglo's unified MCP gateway: cross-drive search, read, upload, move, copy, sharing links and agent governance.",
+  "author": {
+    "name": "Uglo",
+    "url": "https://uglohub.com"
+  },
+  "homepage": "https://uglohub.com/docs/quickstart",
+  "repository": "https://github.com/abcamus/uglo-claude-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "cloud-storage", "google-drive", "onedrive", "dropbox", "box", "s3", "webdav"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://uglohub.com/docs/quickstart",
+  "supportUrl": "https://github.com/abcamus/uglo-claude-plugin/issues",
+  "privacyPolicyUrl": "https://uglohub.com/en/privacy",
+  "termsOfServiceUrl": "https://uglohub.com/en/terms"
+}

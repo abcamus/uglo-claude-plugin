@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uglo": {
+      "type": "http",
+      "url": "https://api.uglohub.com/mcp"
+    }
+  }
+}

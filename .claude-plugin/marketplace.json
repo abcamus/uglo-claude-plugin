@@ -1,0 +1,17 @@
+{
+  "name": "uglo",
+  "owner": {
+    "name": "Uglo",
+    "url": "https://uglohub.com"
+  },
+  "plugins": [
+    {
+      "name": "uglo",
+      "source": "./",
+      "description": "One MCP gateway for 20 cloud storage services."
+    }
+  ],
+  "metadata": {
+    "description": "Uglo MCP connector for Claude Code \u2014 one gateway for 20 cloud storage services."
+  }
+}
